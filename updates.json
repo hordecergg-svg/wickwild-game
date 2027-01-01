@@ -1,5 +1,5 @@
 {
- "build": 8,
+ "build": 9,
  "list": [
   {
    "build": 4,
@@ -43,9 +43,21 @@
     "Your rods are in your backpack",
     "Phoenix quest fixed"
    ]
+  },
+  {
+   "build": 9,
+   "ver": "v8.1",
+   "name": "Mounts with real weight",
+   "notes": [
+    "Your fishing rod is an item you hold: press its key once, then just click",
+    "No more junk from fishing: more than 9 in 10 catches are fish",
+    "All 16 mounts have new animations and real weight",
+    "The app always starts in fullscreen",
+    "Chat is on T, no longer on Enter"
+   ]
   }
  ],
- "file": "Wickwild-8.exe",
- "sha256": "ae0b5373c8aa941512a07db7a81a6c6913730871536048357cb67990af79764a",
- "size": 9997312
+ "file": "Wickwild-9.exe",
+ "sha256": "44c97d672d95d2891c6cfe6a0eecc9a3e61218d891193f3e95604326a40711d6",
+ "size": 10010112
 }
