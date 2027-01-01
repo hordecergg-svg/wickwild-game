@@ -1,5 +1,5 @@
 {
- "build": 12,
+ "build": 13,
  "list": [
   {
    "build": 4,
@@ -87,9 +87,22 @@
     "27 new accessories",
     "60 new missions with 15 new games in the last 15 worlds"
    ]
+  },
+  {
+   "build": 13,
+   "ver": "v10",
+   "name": "Real hands",
+   "notes": [
+    "Real first person: your own arms, your weapon in your fist, and its own moves for every weapon type",
+    "Ragdolls: monsters fly, tumble and flop around",
+    "Hop on your friend's mount, up to four of you on The Dragon",
+    "Gift a friend anything: gold, gear, pets, mounts, hats, clothes and whole bundles",
+    "Bosses in old worlds no longer grow to millions of health",
+    "The E button floats on the thing you can use"
+   ]
   }
  ],
- "file": "Wickwild-12.exe",
- "sha256": "49a185b162c7c2c008159b8f4f787c8fb36fcae602754e9406f730ab1f4d4880",
- "size": 10072576
+ "file": "Wickwild-13.exe",
+ "sha256": "0b50d3c1efe58c4c81e2a7a02e857d1c0966fc1839573a26a0a7373be0667fc7",
+ "size": 10111488
 }
