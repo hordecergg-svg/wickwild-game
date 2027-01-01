@@ -1,0 +1,12 @@
+{
+ "build": 4,
+ "list": [
+  {
+   "build": 4,
+   "name": "Updates by themselves"
+  }
+ ],
+ "file": "Wickwild-4.exe",
+ "sha256": "11cf35fc036a8342353821d1f3cefbe2a0ca119fef32fe0c7d49e4969e059826",
+ "size": 9630208
+}
