@@ -1,12 +1,16 @@
 {
- "build": 4,
+ "build": 5,
  "list": [
   {
    "build": 4,
    "name": "Updates by themselves"
+  },
+  {
+   "build": 5,
+   "name": "Cloudy"
   }
  ],
- "file": "Wickwild-4.exe",
- "sha256": "11cf35fc036a8342353821d1f3cefbe2a0ca119fef32fe0c7d49e4969e059826",
- "size": 9630208
+ "file": "Wickwild-5.exe",
+ "sha256": "a42b064d89975a1baad132da42467c1c2afc1294dc936fa9b9699aa82d6064de",
+ "size": 9644544
 }
