@@ -1,5 +1,5 @@
 {
- "build": 5,
+ "build": 6,
  "list": [
   {
    "build": 4,
@@ -8,9 +8,19 @@
   {
    "build": 5,
    "name": "Cloudy"
+  },
+  {
+   "build": 6,
+   "name": "Dragons and games",
+   "notes": [
+    "28 mini games, one in every world",
+    "7 new mounts, the last one is a full dragon",
+    "The Thunderhead is Restricted, with 3 hard missions",
+    "A trial for every Cloudy item"
+   ]
   }
  ],
- "file": "Wickwild-5.exe",
- "sha256": "a42b064d89975a1baad132da42467c1c2afc1294dc936fa9b9699aa82d6064de",
- "size": 9644544
+ "file": "Wickwild-6.exe",
+ "sha256": "cd25c3ca997944d72ab54c2e1d92671dc4635dea45df7c29cb5448bf89266a56",
+ "size": 9978880
 }
