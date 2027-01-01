@@ -1,5 +1,5 @@
 {
- "build": 10,
+ "build": 11,
  "list": [
   {
    "build": 4,
@@ -67,9 +67,19 @@
     "Attributes stop at 215 each",
     "Cloudy weapons no longer fly"
    ]
+  },
+  {
+   "build": 11,
+   "ver": "v8.3",
+   "name": "Get a grip",
+   "notes": [
+    "You hold all 40 weapons properly now",
+    "The Dragon has a fireball on X: 5 million damage, every 10 seconds",
+    "Dragon fire burns for at least 250,000 each time"
+   ]
   }
  ],
- "file": "Wickwild-10.exe",
- "sha256": "4adf4598ea96acfadbfd61ab2a2828c368e0c03c8130675d6b572494a811f1bd",
- "size": 10011648
+ "file": "Wickwild-11.exe",
+ "sha256": "e6313dbcd9f23da86a9a3441a98c2555b692ab06fa8714fd2ef026e7f21ecd15",
+ "size": 10016256
 }
