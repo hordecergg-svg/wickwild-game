@@ -1,5 +1,5 @@
 {
- "build": 9,
+ "build": 10,
  "list": [
   {
    "build": 4,
@@ -55,9 +55,21 @@
     "The app always starts in fullscreen",
     "Chat is on T, no longer on Enter"
    ]
+  },
+  {
+   "build": 10,
+   "ver": "v8.2",
+   "name": "Free as a dragon",
+   "notes": [
+    "Get back up works again",
+    "The Dragon flies where you look, and its fire deals 1.25 million",
+    "Friends can see your fishing rod",
+    "Attributes stop at 215 each",
+    "Cloudy weapons no longer fly"
+   ]
   }
  ],
- "file": "Wickwild-9.exe",
- "sha256": "44c97d672d95d2891c6cfe6a0eecc9a3e61218d891193f3e95604326a40711d6",
- "size": 10010112
+ "file": "Wickwild-10.exe",
+ "sha256": "4adf4598ea96acfadbfd61ab2a2828c368e0c03c8130675d6b572494a811f1bd",
+ "size": 10011648
 }
