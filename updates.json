@@ -1,13 +1,15 @@
 {
- "build": 7,
+ "build": 8,
  "list": [
   {
    "build": 4,
-   "name": "Updates by themselves"
+   "name": "Updates by themselves",
+   "ver": "v4"
   },
   {
    "build": 5,
-   "name": "Cloudy"
+   "name": "Cloudy",
+   "ver": "v5"
   },
   {
    "build": 6,
@@ -17,7 +19,8 @@
     "7 new mounts, the last one is a full dragon",
     "The Thunderhead is Restricted, with 3 hard missions",
     "A trial for every Cloudy item"
-   ]
+   ],
+   "ver": "v6"
   },
   {
    "build": 7,
@@ -26,10 +29,23 @@
     "Discord shows what you are playing",
     "Room code on Discord, only if you turn it on in Settings",
     "Nimbus now does 150k a slash"
+   ],
+   "ver": "v7"
+  },
+  {
+   "build": 8,
+   "ver": "v8",
+   "name": "Gone fishing",
+   "notes": [
+    "Fishing is possible now, with a much wider bar",
+    "11 new rods, each with its own power",
+    "The new rods bite at once and hook by themselves",
+    "Your rods are in your backpack",
+    "Phoenix quest fixed"
    ]
   }
  ],
- "file": "Wickwild-7.exe",
- "sha256": "a5756052f45d2168538438194e9306203fb2f77abf71f7370cf879bc3106e93c",
- "size": 9990656
+ "file": "Wickwild-8.exe",
+ "sha256": "ae0b5373c8aa941512a07db7a81a6c6913730871536048357cb67990af79764a",
+ "size": 9997312
 }
