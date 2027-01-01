@@ -1,5 +1,5 @@
 {
- "build": 11,
+ "build": 12,
  "list": [
   {
    "build": 4,
@@ -77,9 +77,19 @@
     "The Dragon has a fireball on X: 5 million damage, every 10 seconds",
     "Dragon fire burns for at least 250,000 each time"
    ]
+  },
+  {
+   "build": 12,
+   "ver": "v9",
+   "name": "Meme season",
+   "notes": [
+    "24 meme bundles, from Banana to Final boss",
+    "27 new accessories",
+    "60 new missions with 15 new games in the last 15 worlds"
+   ]
   }
  ],
- "file": "Wickwild-11.exe",
- "sha256": "e6313dbcd9f23da86a9a3441a98c2555b692ab06fa8714fd2ef026e7f21ecd15",
- "size": 10016256
+ "file": "Wickwild-12.exe",
+ "sha256": "49a185b162c7c2c008159b8f4f787c8fb36fcae602754e9406f730ab1f4d4880",
+ "size": 10072576
 }
