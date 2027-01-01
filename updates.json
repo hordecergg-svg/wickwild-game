@@ -1,5 +1,5 @@
 {
- "build": 6,
+ "build": 7,
  "list": [
   {
    "build": 4,
@@ -18,9 +18,18 @@
     "The Thunderhead is Restricted, with 3 hard missions",
     "A trial for every Cloudy item"
    ]
+  },
+  {
+   "build": 7,
+   "name": "On your Discord profile",
+   "notes": [
+    "Discord shows what you are playing",
+    "Room code on Discord, only if you turn it on in Settings",
+    "Nimbus now does 150k a slash"
+   ]
   }
  ],
- "file": "Wickwild-6.exe",
- "sha256": "cd25c3ca997944d72ab54c2e1d92671dc4635dea45df7c29cb5448bf89266a56",
- "size": 9978880
+ "file": "Wickwild-7.exe",
+ "sha256": "a5756052f45d2168538438194e9306203fb2f77abf71f7370cf879bc3106e93c",
+ "size": 9990656
 }
